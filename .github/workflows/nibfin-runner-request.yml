@@ -1,7 +1,0 @@
-name: Old nibfin-runner-request
-on: workflow_dispatch
-jobs:
-  old:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo nibfin-e2e fixture
