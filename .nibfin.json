@@ -1,7 +1,3 @@
 {
-  "models": {
-    "claude": {
-      "delivr": "sonnet"
-    }
-  }
+  "offlineRequeueMinutes": 0
 }
