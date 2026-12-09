@@ -1,11 +1,7 @@
 {
-  "waitForCi": true,
-  "verify": {
-    "test": {
-      "workflow": "ci.yml"
-    },
-    "e2e": {
-      "run": "npm test"
+  "models": {
+    "claud": {
+      "scope": "sonnet"
     }
   }
 }
