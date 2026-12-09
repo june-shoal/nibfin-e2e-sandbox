@@ -1,7 +1,1 @@
-{
-  "models": {
-    "claude": {
-      "delivr": "sonnet"
-    }
-  }
-}
+{"tools": {"node": "22.15.0",
