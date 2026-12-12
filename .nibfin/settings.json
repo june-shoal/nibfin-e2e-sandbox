@@ -1,6 +1,13 @@
 {
-  "checks": [
-    "true",
-    "echo ok"
-  ]
+  "skills": {
+    "shape": {
+      "mode": "override",
+      "path": ".nibfin/skills/shape-override.md"
+    }
+  },
+  "models": {
+    "claude": {
+      "shape": "sonnet"
+    }
+  }
 }
