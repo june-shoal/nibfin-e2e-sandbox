@@ -7,10 +7,7 @@
   },
   "models": {
     "claude": {
-      "deliver": "sonnet"
-    },
-    "codex": {
-      "shape": "fable"
+      "shape": "opus"
     }
   }
 }
