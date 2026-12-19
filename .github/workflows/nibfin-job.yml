@@ -1,0 +1,7 @@
+name: Old nibfin-job
+on: workflow_call
+jobs:
+  old:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo nibfin-e2e fixture
