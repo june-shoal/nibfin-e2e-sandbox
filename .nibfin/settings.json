@@ -1,13 +1,3 @@
 {
-  "skills": {
-    "shape": {
-      "mode": "override",
-      "path": ".nibfin/skills/shape-override.md"
-    }
-  },
-  "models": {
-    "claude": {
-      "shape": "opus"
-    }
-  }
+  "offlineRequeueMinutes": 0
 }
