@@ -3,7 +3,11 @@
   "verify": {
     "test": {
       "workflow": "ci.yml",
-      "timeoutMinutes": 0
+      "timeoutMinutes": 1
+    },
+    "e2e": {
+      "run": "npm test",
+      "timeoutMinutes": 30
     }
   }
 }
