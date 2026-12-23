@@ -1,13 +1,13 @@
 {
-  "waitForCi": true,
-  "verify": {
-    "test": {
-      "workflow": "ci.yml",
-      "timeoutMinutes": 1
-    },
-    "e2e": {
-      "run": "npm test",
-      "timeoutMinutes": 30
+  "skills": {
+    "shape": {
+      "mode": "override",
+      "path": ".nibfin/skills/shape-override.md"
+    }
+  },
+  "models": {
+    "claude": {
+      "shape": "sonnet"
     }
   }
 }
