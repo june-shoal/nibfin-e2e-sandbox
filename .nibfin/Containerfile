@@ -1,2 +1,0 @@
-FROM nibfin
-RUN --mount=type=cache,target=/tmp/cache true
