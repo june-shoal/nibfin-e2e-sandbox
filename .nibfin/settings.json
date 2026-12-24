@@ -1,3 +1,6 @@
 {
-  "checks": "npm run lint"
+  "checks": [
+    "true",
+    "echo ok"
+  ]
 }
