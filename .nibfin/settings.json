@@ -1,3 +1,3 @@
 {
-  "offlineRequeueMinutes": 90
+  "offlineRequeueMinutes": "30"
 }
