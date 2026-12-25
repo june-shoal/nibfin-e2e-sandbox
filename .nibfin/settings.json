@@ -1,6 +1,9 @@
 {
-  "checks": [
-    "true",
-    "echo ok"
-  ]
+  "waitForCi": true,
+  "verify": {
+    "test": {
+      "workflow": "ci.yml",
+      "timeoutMinutes": 0
+    }
+  }
 }
