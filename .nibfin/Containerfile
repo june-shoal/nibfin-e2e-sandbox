@@ -1,2 +1,2 @@
 FROM nibfin
-RUN --mount=type=cache,target=/tmp/cache true
+ENV NODE_OPTIONS=--max-old-space-size=4096
