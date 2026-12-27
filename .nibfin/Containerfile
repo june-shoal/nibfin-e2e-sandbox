@@ -1,0 +1,2 @@
+FROM nibfin
+COPY README.md /tmp/README.md
