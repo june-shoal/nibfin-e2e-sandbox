@@ -1,0 +1,7 @@
+name: Old nibfin-shared-runner
+on: workflow_dispatch
+jobs:
+  old:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo nibfin-e2e fixture
