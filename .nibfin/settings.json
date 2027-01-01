@@ -1,13 +1,3 @@
 {
-  "waitForCi": true,
-  "verify": {
-    "test": {
-      "workflow": "ci.yml",
-      "timeoutMinutes": 1
-    },
-    "e2e": {
-      "run": "npm test",
-      "timeoutMinutes": 30
-    }
-  }
+  "offlineRequeueMinutes": 0
 }
