@@ -1,7 +1,7 @@
 {
   "models": {
-    "claud": {
-      "scope": "sonnet"
+    "claude": {
+      "delivr": "sonnet"
     }
   }
 }
